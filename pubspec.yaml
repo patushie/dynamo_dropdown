@@ -1,0 +1,29 @@
+name: dynamo_dropdown
+description: "A Flutter project that Supports flexible and customizable drop-down widget for Flutter applications, supporting two modes: simple and cascading"
+
+version: 1.0.0
+
+repository: https://github.com/patushie/dynamo_dropdown
+homepage: https://github.com/patushie/dynamo_dropdown
+issue_tracker: https://github.com/patushie/dynamo_dropdown/issues
+
+environment:
+  sdk: ^3.0.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  logger: ^2.4.0
+  intl: ^0.20.0
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+
+  uses-material-design: true
